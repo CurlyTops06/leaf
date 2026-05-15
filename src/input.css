@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "DM Serif Display", serif;
+  --font-sans: "DM Sans", sans-serif;
+
+  --color-cream: #faf7f2;
+  --color-forest: #2d4a3e;
+  --color-sage: #7a9e8e;
+  --color-gold: #c9a84c;
+}
+
+@layer base {
+  .container {
+    @apply max-w-7xl w-full mx-auto px-4;
+  }
+}
+
+@layer components {
+  .features_card {
+    @apply px-5 py-5 bg-white rounded-2xl shadow-md border-gray-400 hover:shadow-xl;
+  }
+  .burger_button {
+    @apply text-forest bg-forest w-8 h-[0.2rem] border block rounded-full mb-1;
+  }
+  .toggle_menu.open span:first-child {
+    transform: translate(0, 10.6px) rotate(230deg);
+    transition: all ease-in-out 0.5s;
+  }
+  .toggle_menu.open span:nth-child(2) {
+    opacity: 0;
+    transition: all ease-in-out 0.5s;
+  }
+  .toggle_menu.open span:last-child {
+    transform: translate(0, -5px) rotate(-230deg);
+    transition: all ease-in-out 0.5s;
+  }
+  #mobile-menu.open {
+    display: flex;
+    transition: all ease-in-out 0.5s;
+  }
+}

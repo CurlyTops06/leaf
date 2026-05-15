@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leaf</title>
+    <link rel="icon" href="/leaf-solid-full.svg" />
+    <link rel="stylesheet" href="/src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section class="bg-cream">
+      <!-- Header -->
+      <div
+        class="px-4 py-4 shadow-xs sticky top-0 justify-items-center bg-cream"
+      >
+        <div class="container">
+          <div class="flex justify-between justify-items-center align-center">
+            <!-- Logo -->
+            <div class="font-serif">
+              <h2 class="text-2xl text-forest">
+                Leaf<span class="text-gold">.</span>
+              </h2>
+            </div>
+            <div class="flex-col align-middle">
+              <!-- Nav -->
+              <nav>
+                <div class="header_menu items-center hidden sm:flex">
+                  <ul class="flex-row sm:flex font-sans gap-8 text-forest">
+                    <li class=""><a href="">About</a></li>
+                    <li class=""><a href="">Features</a></li>
+                    <li class=""><a href="">Team</a></li>
+                  </ul>
+                  <a
+                    class="sm:block px-5 py-2 bg-forest text-cream rounded-full ml-7 cursor-pointer hover:shadow-xl"
+                  >
+                    Contact
+                  </a>
+                </div>
+                <!-- Toggle Menu -->
+                <div
+                  class="toggle_menu flex-col align-middle sm:hidden cursor-pointer"
+                >
+                  <span class="burger_button"></span>
+                  <span class="burger_button"></span>
+                  <span class="burger_button mb-0"></span>
+                </div>
+              </nav>
+            </div>
+          </div>
+          <!-- Mobile Menu -->
+          <div
+            id="mobile-menu"
+            class="hidden w-full flex-col md:hidden py-6 gap-4 text-sm font-medium text-forest/80 justify-items-center"
+          >
+            <a href="#about" class="hover:text-forest transition-colors"
+              >About</a
+            >
+            <a href="#features" class="hover:text-forest transition-colors"
+              >Features</a
+            >
+            <a href="#team" class="hover:text-forest transition-colors">Team</a>
+            <a
+              href="#contact"
+              class="bg-forest text-cream text-center px-5 py-2.5 rounded-full font-semibold hover:bg-sage transition-colors"
+            >
+              Contact
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- Banner -->
+      <div id="#banner" class="justify-items-center">
+        <div class="container justify-items-center">
+          <div class="w-auto md:w-lg py-25 justify-items-center text-center">
+            <span
+              class="inline-block bg-sage/20 text-sage text-xs font-semibold uppercase tracking-widest px-4 py-1.5 rounded-full"
+            >
+              Welcome to Tailwind
+            </span>
+            <h1
+              class="font-serif text-forest text-5xl sm:text-7xl py-6 w-auto sm:w-sm text-center"
+            >
+              Simplicity is <span class="text-gold italic">beauty.</span>
+            </h1>
+            <p class="text-center text-forest/70 w-auto h-auto">
+              A gentle introduction to Tailwind CSS - where every class name
+              tells a story and your stylesheet stays spotlessly clean.
+            </p>
+            <!-- <div
+              class="flex w-full flex-col sm:flex-row justify-center gap-5 mt-8"
+            >
+              <button
+                class="w-full py-3 px-5 bg-forest text-cream rounded-full cursor-pointer hover:drop-shadow-forest"
+              >
+                Get Started
+              </button>
+              <button
+                class="w-full py-3 px-5 bg-cream border border-forest rounded-full cursor-pointer hover:drop-shadow-forest"
+              >
+                See Features
+              </button>
+            </div> -->
+            <div
+              class="flex w-full flex-col sm:flex-row gap-4 justify-center mt-8"
+            >
+              <a
+                href="#about"
+                class="bg-forest text-cream px-8 py-3.5 rounded-full font-semibold hover:bg-sage transition-colors duration-200"
+              >
+                Get Started
+              </a>
+              <a
+                href="#features"
+                class="border border-forest/30 text-forest px-8 py-3.5 rounded-full font-semibold hover:border-forest transition-colors duration-200"
+              >
+                See Features
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- About -->
+      <div id="#about" class="justify-items-center bg-forest py-20">
+        <div class="container">
+          <div class="w-full justify-items-center gap-5 lg:flex block">
+            <!-- Left Side -->
+            <div class="w-full lg:w-1/2">
+              <p class="text-gold text-sm font-sans uppercase">About</p>
+              <h2 class="text-cream text-5xl w-2xs py-4 font-serif">
+                Write less. Do more.
+              </h2>
+              <p class="mb-5 text-cream">
+                Tailwind CSS is a utility-first framework. Instead of writing
+                custom CSS, you apply small, single-purpose classes directly in
+                your HTML.
+              </p>
+              <p class="text-cream">
+                The result? Faster development, consistent design, and zero
+                unused styles shipped to your users.
+              </p>
+            </div>
+            <!-- Right Side -->
+            <div
+              class="w-full lg:w-1/2 bg-cream/10 rounded-2xl p-6 font-mono text-sm leading-relaxed text-cream/80 border border-cream/10"
+            >
+              <p class="text-gold mb-1">/* Tailwind in action */</p>
+              <p>&lt;<span class="text-sage">div</span></p>
+              <p class="pl-4">class=<span class="text-gold">"</span></p>
+              <p class="pl-8 text-gold">flex items-center</p>
+              <p class="pl-8 text-gold">gap-4 p-6</p>
+              <p class="pl-8 text-gold">bg-white rounded-xl</p>
+              <p class="pl-8 text-gold">shadow-md</p>
+              <p class="pl-4"><span class="text-gold">"</span></p>
+              <p>&gt;</p>
+              <p class="pl-4 text-cream/50">...your content</p>
+              <p>&lt;/<span class="text-sage">div</span>&gt;</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Features -->
+      <div id="#features" class="justify-items-center py-15">
+        <div class="container justify-items-center">
+          <p class="text-gold font-sans font-semibold mb-3">Features</p>
+          <h2 class="text-forest text-5xl font-serif">Why Tailwind</h2>
+          <!-- Features_cards -->
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-3 gap-5 py-5 font-sans"
+          >
+            <!-- Card 1 -->
+            <div class="features_card">
+              <div class="px-4 py-3 rounded-xl shadow-2xl bg-cream block w-fit">
+                <i class="fa-solid fa-bolt text-gold"></i>
+              </div>
+              <h3 class="text-xl my-4">Utility-First</h3>
+              <p class="text-md text-gray-500">
+                Build any design directly in your markup with hundreds of
+                low-level utility classes.
+              </p>
+            </div>
+            <!-- Card 2 -->
+            <div class="features_card">
+              <div class="px-4 py-3 rounded-xl shadow-2xl bg-cream block w-fit">
+                <i class="fa-solid fa-mobile-retro text-gold"></i>
+              </div>
+              <h3 class="text-xl my-4">Responsive</h3>
+              <p class="text-md text-gray-500">
+                Every utility can be applied at specific breakpoints using
+                intuitive prefixes like md: and lg :.
+              </p>
+            </div>
+            <!-- Card 3 -->
+            <div class="features_card">
+              <div class="px-4 py-3 rounded-xl shadow-2xl bg-cream block w-fit">
+                <i class="fa-solid fa-palette text-gold"></i>
+              </div>
+              <h3 class="text-xl my-4">Customizable</h3>
+              <p class="text-md text-gray-500">
+                Extend Tailwind's default theme with your own colors, fonts,
+                spacing and more in a config file.
+              </p>
+            </div>
+            <!-- Card 4 -->
+            <div class="features_card">
+              <div class="px-4 py-3 rounded-xl shadow-2xl bg-cream block w-fit">
+                <i class="fa-solid fa-moon text-gold"></i>
+              </div>
+              <h3 class="text-xl my-4">Dark Mode</h3>
+              <p class="text-md text-gray-500">
+                Enable dark mode with a single class prefix. Design both light
+                and dark themes effortlessly.
+              </p>
+            </div>
+            <!-- Card 5 -->
+            <div class="features_card">
+              <div class="px-4 py-3 rounded-xl shadow-2xl bg-cream block w-fit">
+                <i class="fa-solid fa-puzzle-piece text-gold"></i>
+              </div>
+              <h3 class="text-xl my-4">Component Friendly</h3>
+              <p class="text-md text-gray-500">
+                Works seamlessly with React, Vue, Laravel, and any modern
+                framework you prefer.
+              </p>
+            </div>
+            <!-- Card 6 -->
+            <div class="features_card">
+              <div class="px-4 py-3 rounded-xl shadow-2xl bg-cream block w-fit">
+                <i class="fa-solid fa-box-archive text-gold"></i>
+              </div>
+              <h3 class="text-xl my-4">Tiny Bundle</h3>
+              <p class="text-md text-gray-500">
+                Tailwind removes all unused CSS in production, giving you
+                incredibly small file sizes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Team -->
+      <div id="#team" class="justify-items-center py-15 bg-sage/30 h-full">
+        <div class="container justify-items-center">
+          <p class="uppercase text-gold text-md font-bold shadow-2xl">Team</p>
+          <h2 class="text-5xl font-serif text-forest font-medium">
+            Meet the crew
+          </h2>
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 justify-between justify-items-center w-full py-10 gap-5"
+          >
+            <!-- Crew 1 -->
+            <div class="w-fit justify-items-center">
+              <h2
+                class="w-fit text-2xl px-11 py-9 rounded-full bg-forest/50 text-center font-serif text-white mb-3"
+              >
+                A
+              </h2>
+              <h5 class="font-semibold text-forest">Ana Reyes</h5>
+              <p class="text-gray-600">Lead Designer</p>
+            </div>
+            <!-- Crew 2 -->
+            <div class="w-fit justify-items-center">
+              <h2
+                class="w-fit text-2xl px-11 py-9 rounded-full bg-gold text-center font-serif text-white mb-3"
+              >
+                B
+              </h2>
+              <h5 class="font-semibold text-forest">Ben Lim</h5>
+              <p class="text-gray-600">Frontend Dev</p>
+            </div>
+            <!-- Crew 3 -->
+            <div class="w-fit justify-items-center">
+              <h2
+                class="w-fit text-2xl px-11 py-9 rounded-full bg-forest text-center font-serif text-white mb-3"
+              >
+                C
+              </h2>
+              <h5 class="font-semibold text-forest">Clara Santos</h5>
+              <p class="text-gray-600">Product Manager</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Contact -->
+      <div id="#contact" class="justify-items-center py-15 h-full shadow-sm">
+        <div class="container justify-items-center">
+          <div class="w-md justify-items-center">
+            <p class="uppercase text-gold text-md font-bold">Contact</p>
+            <h2 class="p-5 text-forest text-6xl font-serif">Say hello.</h2>
+            <p class="text-gray-400 w-md text-center">
+              Have a question or want to learn more? Drop us a message and we'll
+              get back to you.
+            </p>
+            <form class="w-full py-5">
+              <input
+                class="flex py-4 px-4 bg-white border border-gray-400 rounded-2xl w-full mb-5"
+                type="text"
+                placeholder="Your name"
+              />
+              <input
+                class="flex py-4 px-4 bg-white border border-gray-400 rounded-2xl w-full mb-5"
+                type="text"
+                placeholder="Your email"
+              />
+              <textarea
+                rows="w-full"
+                cols="30"
+                placeholder="Your Message"
+                class="flex py-4 px-4 bg-white border border-gray-400 rounded-2xl w-full mb-5"
+              ></textarea>
+              <button
+                class="w-full bg-forest text-cream py-3 rounded-full font-sans font-bold cursor-pointer"
+              >
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <!-- Footer -->
+      <div class="justify-items-center py-10">
+        <p class="text-sm text-gray-500">
+          @ 2025 Leaf. Built with
+          <span class="text-gold"><i class="fa-solid fa-heart"></i></span> and
+          Tailwind CSS.
+        </p>
+      </div>
+    </section>
+    <script src="/src/script.js"></script>
+  </body>
+</html>
